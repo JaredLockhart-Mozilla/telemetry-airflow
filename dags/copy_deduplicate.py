@@ -204,6 +204,7 @@ with models.DAG(
             ("firefox_public_data_report", "hour=1, minute=0"),  # only on Mondays
             ("glam_fenix", "hour=2, minute=0"),
             ("glam_fog", "hour=2, minute=0"),
+            ("highwind", "hour=11, minute=0"),
         }
 
         for downstream_dependency in downstream_dependencies:
